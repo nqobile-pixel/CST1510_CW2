@@ -1,0 +1,101 @@
+id,language,full_name,total_forks,repo_url,description,private,created_at,total_open_issues,stars
+2474719,CSS,python/getpython3.com,16,https://github.com/python/getpython3.com,getpython3.com page and resources.,False,2011-09-28T12:30:52Z,8,46
+3698918,Python,python/community-starter-kit,24,https://github.com/python/community-starter-kit,Collection of resources for Python community organizers,False,2012-03-12T19:23:37Z,3,52
+4241382,Python,python/psf-docs,10,https://github.com/python/psf-docs,PSF Docs,False,2012-05-06T14:19:20Z,3,23
+4299040,Python,python/historic-python-materials,15,https://github.com/python/historic-python-materials,Contains some old pages from python.org,False,2012-05-11T16:15:38Z,0,24
+4389262,Ruby,python/psf-chef,35,https://github.com/python/psf-chef,Chef configuration and cookbooks for the Python Software Foundation,False,2012-05-21T02:31:56Z,1,47
+5630360,Shell,python/psfoutreach,8,https://github.com/python/psfoutreach,PSF Outreach website,False,2012-08-31T15:19:30Z,9,8
+6127047,Python,python/pythondotorg,713,https://github.com/python/pythondotorg,Source code for python.org,False,2012-10-08T16:00:15Z,33,1675
+7053637,Python,python/mypy,3498,https://github.com/python/mypy,Optional static typing for Python,False,2012-12-07T13:30:23Z,3276,20757
+7567351,Python,python/raspberryio,39,https://github.com/python/raspberryio,Source code for raspberry.io,False,2013-01-11T21:29:18Z,19,229
+8930173,,python/pycon-code-of-conduct,92,https://github.com/python/pycon-code-of-conduct,pycon code of conduct,False,2013-03-21T14:08:58Z,6,118
+13414105,reStructuredText,python/peps,1821,https://github.com/python/peps,Python Enhancement Proposals,False,2013-10-08T13:27:12Z,58,5046
+15926039,Python,python/packaging.python.org,1784,https://github.com/python/packaging.python.org,Python Packaging User Guide,False,2014-01-15T05:37:10Z,93,1688
+23242304,Hurl,python/psf-salt,72,https://github.com/python/psf-salt,PSF infrastructure configuration,False,2014-08-22T22:49:43Z,41,125
+23553472,Python,python/docsbuild-scripts,73,https://github.com/python/docsbuild-scripts,Scripts for building the documentation on docs.python.org,False,2014-09-01T19:29:17Z,8,83
+24216135,Python,python/planet,204,https://github.com/python/planet,Configuration for Python planets,False,2014-09-19T04:26:25Z,41,144
+24604008,Python,python/typing,314,https://github.com/python/typing,Python static typing home. Hosts the documentation and a user help forum.,False,2014-09-29T16:54:42Z,236,1788
+28198936,HTML,python/speed.python.org,3,https://github.com/python/speed.python.org,,False,2014-12-18T19:48:53Z,0,15
+31696383,Python,python/typeshed,2176,https://github.com/python/typeshed,"Collection of library stubs for Python, with static types",False,2015-03-05T04:51:28Z,521,5162
+33739295,,python/asyncio,181,https://github.com/python/asyncio,asyncio historical repository,False,2015-04-10T16:41:54Z,86,1081
+40912239,Python,python/buildbot,8,https://github.com/python/buildbot,Fork of BuildBot formerly running on buildbot.python.org,False,2015-08-17T16:56:20Z,0,8
+43700638,HTML,python/psf-packages,5,https://github.com/python/psf-packages,Packages for the PSF infrastructure,False,2015-10-05T17:13:37Z,1,9
+51875828,C,python/typed_ast,54,https://github.com/python/typed_ast,Modified fork of CPython's ast module that parses `# type:` comments,False,2016-02-16T22:40:09Z,1,234
+54906742,Python,python/the-knights-who-say-ni,34,https://github.com/python/the-knights-who-say-ni,CLA enforcement bot for Python organization projects,False,2016-03-28T16:39:27Z,0,86
+58329029,Python,python/devinabox,9,https://github.com/python/devinabox,Documentation and tools to help host a sprint on Python core development,False,2016-05-08T20:03:52Z,6,19
+60299360,HTML,python/pythontestdotnet,12,https://github.com/python/pythontestdotnet,source of pythontest.net (resources used for Python test suite),False,2016-06-02T21:42:55Z,0,15
+61229691,HTML,python/pythonineducation.org,28,https://github.com/python/pythonineducation.org,The pythonineducation.org website,False,2016-06-15T18:10:10Z,9,33
+61442459,Python,python/tlsproxy,9,https://github.com/python/tlsproxy,,False,2016-06-18T16:26:09Z,0,10
+63972479,Python,python/devguide,1097,https://github.com/python/devguide,The Python developer's guide,False,2016-07-22T17:48:56Z,124,2117
+65913794,,python/overload-sig,4,https://github.com/python/overload-sig,"Discussion about discussion overload, see https://mail.python.org/mm3/mailman3/lists/overload-sig@python.org/",False,2016-08-17T14:22:49Z,3,6
+65949828,Python,python/pyperformance,215,https://github.com/python/pyperformance,Python Performance Benchmark Suite,False,2016-08-17T23:43:22Z,73,1047
+67442350,Python,python/release-tools,50,https://github.com/python/release-tools,Scripts for making (C)Python releases,False,2016-09-05T18:25:11Z,25,66
+76080865,Python,python/core-workflow,59,https://github.com/python/core-workflow,Issue tracker for CPython's workflow,False,2016-12-10T00:36:07Z,10,103
+80488055,Python,python/buildmaster-config,67,https://github.com/python/buildmaster-config,Configuration for buildbot.python.org,False,2017-01-31T03:29:06Z,11,61
+81598961,Python,python/cpython,36536,https://github.com/python/cpython,The Python programming language,False,2017-02-10T19:23:51Z,9334,78068
+83239542,Python,python/docker-bpo,16,https://github.com/python/docker-bpo,Docker image for bugs.python.org,False,2017-02-26T20:47:20Z,2,15
+87574304,Python,python/bedevere,70,https://github.com/python/bedevere,A bot to help identify missing information for CPython pull requests,False,2017-04-07T18:15:00Z,15,142
+92079817,,python/cpython-source-deps,51,https://github.com/python/cpython-source-deps,Source for packages that the cpython build process depends on,False,2017-05-22T17:20:29Z,0,32
+92080048,,python/cpython-bin-deps,38,https://github.com/python/cpython-bin-deps,Binaries that the cpython build process depends on,False,2017-05-22T17:22:58Z,0,32
+92097535,Python,python/python-docs-fr,261,https://github.com/python/python-docs-fr,Mirroir de https://git.afpy.org/AFPy/python-docs-fr,False,2017-05-22T20:40:58Z,2,355
+93341818,CSS,python/python-docs-theme,85,https://github.com/python/python-docs-theme,Sphinx theme for Python documentation,False,2017-06-04T21:14:32Z,14,90
+94006355,,python/python-docs-hu,9,https://github.com/python/python-docs-hu,Hungarian Translation of the Python Documentation,False,2017-06-11T13:32:05Z,0,13
+94006436,Python,python/python-docs-ja,40,https://github.com/python/python-docs-ja,Japanese Translation of the Python Documentation,False,2017-06-11T13:33:21Z,0,76
+94006508,Makefile,python/python-docs-bn-in,4,https://github.com/python/python-docs-bn-in,Bengali Translation of the Python Documentation,False,2017-06-11T13:34:47Z,5,7
+95158375,Python,python/python-docs-pt-br,44,https://github.com/python/python-docs-pt-br,Brazilian Portuguese translation of the Python Documentation,False,2017-06-22T21:33:42Z,17,166
+95175803,,python/psf-infra-meta,8,https://github.com/python/psf-infra-meta,Meta-repository for PSF backed or managed systems. Created mainly for the issue tracker :),False,2017-06-23T02:32:37Z,44,12
+99449805,Go,python/consul-operator,6,https://github.com/python/consul-operator,A kubernetes operator for consul,False,2017-08-05T21:57:14Z,2,19
+100368452,,python/redistributor-guide,4,https://github.com/python/redistributor-guide,Guidance & recommendations for anyone publishing their own binary builds of CPython,False,2017-08-15T10:53:53Z,1,9
+100623862,,python/psf-community-resources,6,https://github.com/python/psf-community-resources,Short guides to PSF-related resources,False,2017-08-17T16:27:10Z,7,14
+102508556,Python,python/miss-islington,46,https://github.com/python/miss-islington,🐍🍒⛏🤖 - A bot for backporting and merging CPython pull requests,False,2017-09-05T17:06:04Z,4,116
+114343554,Python,python/bpo-builder,5,https://github.com/python/bpo-builder,bugs.python.org builder image & other deployment artifacts,False,2017-12-15T08:00:38Z,5,8
+117242222,,python/python-docs-ko,59,https://github.com/python/python-docs-ko,Korean translation of the Python documentation,False,2018-01-12T13:07:00Z,378,78
+127166423,,python/python-dev-survey,3,https://github.com/python/python-dev-survey,Place for gathering feedback from the public on the Python Developers Survey,False,2018-03-28T16:12:03Z,12,12
+137490374,,python/bugs.python.org,7,https://github.com/python/bugs.python.org,Meta-issue tracker for bugs.python.org,False,2018-06-15T13:23:47Z,4,13
+138458545,Python,python/python-docs-zh-tw,234,https://github.com/python/python-docs-zh-tw,Traditional Chinese (zh-tw) translation of the Python Documentation,False,2018-06-24T06:19:52Z,50,288
+148399527,Python,python/blurb_it,25,https://github.com/python/blurb_it,`blurb add` over the internet,False,2018-09-12T00:53:09Z,9,35
+154145163,,python/python-docs-zh-cn,109,https://github.com/python/python-docs-zh-cn,Simplified Chinese translation of the Python documentation,False,2018-10-22T13:03:51Z,6,473
+165752308,Python,python/mypy_extensions,42,https://github.com/python/mypy_extensions,Extensions for mypy,False,2019-01-14T23:37:26Z,8,157
+170376737,Makefile,python/steering-council,37,https://github.com/python/steering-council,Communications from the Steering Council,False,2019-02-12T19:18:46Z,9,185
+172050043,Python,python/codespeed,25,https://github.com/python/codespeed,A fork of Codespeed that includes the instances run at https://speed.python.org/ and https://speed.pypy.org,False,2019-02-22T10:53:30Z,14,42
+182553592,,python/python-docs-it,13,https://github.com/python/python-docs-it,Italian translation of the Python documentation.,False,2019-04-21T15:55:34Z,5,16
+185224402,Python,python/python-docs-es,418,https://github.com/python/python-docs-es,Spanish translation of the Python documentation.,False,2019-05-06T15:33:13Z,444,372
+189480743,Python,python/cherry-picker,54,https://github.com/python/cherry-picker,🐍🍒⛏ Utility script for backporting/cherry-picking CPython changes from master into one of the maintenance branches.,False,2019-05-30T20:49:46Z,16,66
+189506228,,python/.github,36,https://github.com/python/.github,Organization-wide GitHub settings,False,2019-05-31T01:27:21Z,3,15
+214049428,Python,python/python-docs-id,32,https://github.com/python/python-docs-id,Terjemahan Bahasa Indonesia untuk Dokumentasi Python,False,2019-10-10T00:18:41Z,1,84
+227235970,Python,python/python-docs-pl,18,https://github.com/python/python-docs-pl,Polskie tłumaczenie dokumentacji Pythona,False,2019-12-10T23:37:12Z,4,59
+228462148,,python/exceptiongroups,4,https://github.com/python/exceptiongroups,An early draft of a PEP around Exception Groups in Python,False,2019-12-16T19:41:57Z,2,23
+237821775,,python/hugs.python.org,5,https://github.com/python/hugs.python.org,,False,2020-02-02T19:09:38Z,1,12
+242158882,Python,python/tzdata,28,https://github.com/python/tzdata,Python package wrapping the IANA time zone database,False,2020-02-21T14:32:53Z,6,129
+269418584,C++,python/pythoncapi-compat,45,https://github.com/python/pythoncapi-compat,  The pythoncapi-compat project can be used to write a C extension supporting a wide range of Python versions with a single code base.,False,2020-06-04T17:09:06Z,0,112
+285913947,Python,python/core-sprint,17,https://github.com/python/core-sprint,Repo for Virtual Core Dev Sprint 2020,False,2020-08-07T20:19:04Z,2,18
+306147182,Python,python/importlib_resources,56,https://github.com/python/importlib_resources,Backport of the importlib.resources module,False,2020-10-21T21:02:58Z,13,76
+306448340,Python,python/importlib_metadata,107,https://github.com/python/importlib_metadata,Library to access metadata for Python packages,False,2020-10-22T20:13:11Z,15,144
+309193997,Python,python/pootle-python-org-backup,6,https://github.com/python/pootle-python-org-backup,,False,2020-11-01T21:41:47Z,0,6
+329680286,,python/language-summit,3,https://github.com/python/language-summit,Resources for the annual Python Language Summit,False,2021-01-14T17:01:30Z,0,9
+358684955,Makefile,python/docs-community,30,https://github.com/python/docs-community,Community management for documentation contributors and the Docs Workgroup,False,2021-04-16T18:19:40Z,21,57
+389008456,Python,python/discord-bot,11,https://github.com/python/discord-bot,Discord Bot for Core Devs Discord server,False,2021-07-24T05:21:05Z,4,25
+439623558,Python,python/python-docs-tr,50,https://github.com/python/python-docs-tr,Turkish Translation of the Python Documentation,False,2021-12-18T13:34:26Z,58,129
+494077289,Python,python/typing_extensions,159,https://github.com/python/typing_extensions,Backported and experimental type hints for Python,False,2022-05-19T13:12:25Z,18,599
+504323168,Makefile,python/python-docs-uk,16,https://github.com/python/python-docs-uk,Ukrainian translation of the Python Documentation,False,2022-06-16T22:26:58Z,12,33
+656847333,Python,python/bench_runner,13,https://github.com/python/bench_runner,Code for running pyperformance benchmarks on Github Action runners,False,2023-06-21T19:07:30Z,18,10
+724378571,,python/typing-council,4,https://github.com/python/typing-council,Decisions by the Python Typing Council,False,2023-11-28T00:34:08Z,4,58
+735568182,,python/python-docs-ru,7,https://github.com/python/python-docs-ru,Russian Translation of the Python Docs,False,2023-12-25T11:39:35Z,1,21
+740726840,HTML,python/editorial-board,4,https://github.com/python/editorial-board,Communications of the Python Documentation Editorial Board,False,2024-01-08T23:57:46Z,3,14
+772031619,Python,python/python-docs-el,26,https://github.com/python/python-docs-el,Greek Translation of the Python Documentation,False,2024-03-14T12:05:47Z,856,30
+775007678,Python,python/blurb,17,https://github.com/python/blurb,Command-line tool to manage CPython Misc/NEWS.d entries,False,2024-03-20T15:41:45Z,4,23
+819981950,Python,python/webhook-mailer,6,https://github.com/python/webhook-mailer,GitHub Webhooks -> Email,False,2024-06-25T15:03:10Z,3,4
+821105577,Python,python/psrt-ghsa-bot,5,https://github.com/python/psrt-ghsa-bot,Bot which adds the PSRT GitHub team and CVE IDs to GitHub Security Advisories,False,2024-06-27T20:31:00Z,9,8
+861901369,Dockerfile,python/cpython-devcontainers,29,https://github.com/python/cpython-devcontainers,Repository for devcontainers of CPython,False,2024-09-23T17:42:22Z,2,16
+930032802,Python,python/python-docs-fa,20,https://github.com/python/python-docs-fa,Farsi (Persian) translation of the official Python documentation,False,2025-02-10T00:01:14Z,10,107
+942644792,PowerShell,python/python-docs-ro,5,https://github.com/python/python-docs-ro,O traducere în românește a documentației Python.,False,2025-03-04T12:45:13Z,0,3
+974364212,Python,python/pymanager,83,https://github.com/python/pymanager,The Python Install Manager (for Windows),False,2025-04-28T16:59:04Z,18,387
+1006259285,Python,python/memory.python.org,10,https://github.com/python/memory.python.org,A memory benchmarking and analysis tool for CPython development,False,2025-06-21T21:12:24Z,9,19
+1037538655,,python/python-docs-sv,2,https://github.com/python/python-docs-sv,Sweedish Translation of the Python Documentation,False,2025-08-13T18:16:02Z,0,2
+1075604713,Python,python/prebuilt-cpython,12,https://github.com/python/prebuilt-cpython,Repository for discussing/planning prebuilt binaries of CPython,False,2025-10-13T18:18:24Z,2,33
+1098149642,Python,python/library-fuzzers,13,https://github.com/python/library-fuzzers,"Fuzzer definitions, seed corpora and dictionaries to fuzz-test the stdlib",False,2025-11-17T10:16:26Z,19,7
+1156848641,Astro,python/python-insider-blog,17,https://github.com/python/python-insider-blog,,False,2026-02-13T05:49:21Z,10,33
+1266055386,,python/python-docs-pa,5,https://github.com/python/python-docs-pa,Punjabi (India) translation of the Python Documentation.,False,2026-06-11T09:35:22Z,10,6
+1361702516,Python,python/python-docs-de,3,https://github.com/python/python-docs-de,German translation of the Python Documentation,False,2026-09-08T17:28:15Z,2,2
+1367449019,Python,python/turtle-translations,3,https://github.com/python/turtle-translations,Translations of the docstrings of Python's 'turtle' module.,False,2026-09-12T15:57:14Z,3,2
+1376359880,,python/packaging-council,5,https://github.com/python/packaging-council,Public Records from the Python Packaging Council,False,2026-09-18T19:40:04Z,4,7
