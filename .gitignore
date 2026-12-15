@@ -19,3 +19,4 @@ __pycache__/
 #hashes and qr code
 DATA/users.txt
 qr_auth.png
+DATA/app.db
